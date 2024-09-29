@@ -18,10 +18,10 @@ Welcome to the KasR3Hook wiki!
 			 指针类型：
 			 	PCHAR
 			 	PWCHAR
-				指针 : 带长度(Buffer, Length)   : PVOID , ParamterIndex  	//第ParameterIndex参数代表Buffer的长度 序号从1开始
-  	 	  指针 ：不带长度(PCHAR/PWCHAR)   : PCHAR,PWCHAR....
-  		  指针 + 固定长度(PLONG)          : PINT + N								//N (N/8)Bytes
-			 例子 ：
+				指针 : 带长度(Buffer, Length)   : PVOID , ParamterIndex  //第ParameterIndex参数代表Buffer的长度 序号从1开始
+  	 	                指针 ：不带长度(PCHAR/PWCHAR)   : PCHAR,PWCHAR....
+  		                指针 + 固定长度(PLONG)          : PINT + N	//N (N/8)Bytes
+			  例子 ：
 			 	_Success_(return != 0)
 				INT32
 				WINAPI
